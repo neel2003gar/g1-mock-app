@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon-only mark (steering wheel + G1), optimized for small sizes -->
+  <circle cx="120" cy="120" r="100" fill="#0F172A"/>
+  <circle cx="120" cy="120" r="74" fill="#FFFFFF"/>
+  <rect x="116" y="58" width="8" height="38" rx="4" fill="#0F172A"/>
+  <rect x="78" y="148" width="84" height="8" rx="4" fill="#0F172A"/>
+  <circle cx="120" cy="120" r="34" fill="#0F172A"/>
+  <rect x="88" y="98" width="64" height="44" fill="#0F172A"/>
+  <text x="120" y="120" text-anchor="middle"
+        font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="800" fill="#FFFFFF" dominant-baseline="middle">G1</text>
+  <path d="M120 18 L132 38 L108 38 Z" fill="#E11D48" opacity="0.9"/>
+</svg>

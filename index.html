@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ontario G1 Practice Test</title>
+    <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="./assets/images/logo-mark.svg" />
+  </head>
+  <body id="top" data-page="home">
+    <header class="site-header">
+      <div class="gov-top">
+        <div class="container top-inner">
+          <div class="left">
+            <div class="meta-ticker mini" aria-label="Site banner ticker">
+              <div class="meta-track">
+                <div class="meta-item">
+                  <img src="./assets/images/og-iamge-can.svg" alt="Flag" height="16" />
+                  <span>Ontario Driver Knowledge Practice</span>
+                </div>
+                <div class="meta-sep">•</div>
+                <div class="meta-item"><span>Ontario Driver Knowledge Practice</span></div>
+                <div class="meta-sep">•</div>
+              </div>
+            </div>
+          </div>
+          <div class="right">
+            <a href="#practice">Practice</a>
+            <a href="./fulltest.html">Mock Test</a>
+            <a href="./about.html">About</a>
+          </div>
+        </div>
+      </div>
+      <div class="gov-header">
+        <div class="container header-inner">
+          <a class="gov-brand" href="./index.html">
+            <img src="./assets/images/logo-mark.svg" alt="Site logo" class="logo" />
+            <span class="title">Ontario G1 Practice</span>
+          </a>
+          <nav class="gov-nav">
+            <a class="active" href="./index.html">Home</a>
+            <a href="#practice">Practice Tests</a>
+            <a href="./fulltest.html">Full Mock Test</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+      <div class="gov-meta">
+        <div class="container">
+          <div class="meta-ticker" aria-label="Session status ticker">
+            <div class="meta-track">
+              <div class="meta-item"><strong>Session ID:</strong> <span id="sessionId" class="js-session-id">—</span></div>
+              <div class="meta-sep">•</div>
+              <div class="meta-item"><strong>Started:</strong> <span id="sessionStart" class="js-session-start">—</span></div>
+              <div class="meta-sep">•</div>
+              <div class="meta-item"><strong>Current time:</strong> <span id="currentTime" class="js-clock">—</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+  <section class="hero gov hero-unique hero-modern">
+        <div class="container gov-logos">
+          <img src="./assets/images/og-iamge-ontarrio.svg" alt="Ontario wordmark" class="wordmark-large ontario-mark" />
+          <img src="./assets/images/og-iamge-can.svg" alt="Flag" class="wordmark-large" />
+        </div>
+        <div class="container hero-single">
+          <div class="hero-content">
+            <div class="hero-copy">
+              <div class="hero-head">
+                <img src="./assets/images/logo-mark.svg" alt="Ontario G1" class="hero-app" />
+                <h1>Ontario G1 Practice Test</h1>
+              </div>
+              <p>Prepare for the G1 knowledge exam with exam-style questions, clear explanations, and a timed mock test—organized in a way that feels official.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="./fulltest.html">Start Full Mock Test</a>
+                <a class="btn" href="#practice">See Practice Tests</a>
+              </div>
+              <div class="hero-badges">
+                <span class="tag">Free</span>
+                <span class="tag">No signup</span>
+                <span class="tag">Exam‑style</span>
+              </div>
+              <ul class="hero-meta">
+                <li>Signs + Rules</li>
+                <li>Instant feedback</li>
+                <li>Mobile‑friendly</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="container stats-grid">
+            <div class="stat"><div class="stat-num">40</div><div class="stat-label">Mock Test Questions</div></div>
+            <div class="stat"><div class="stat-num">30m</div><div class="stat-label">Timer</div></div>
+            <div class="stat"><div class="stat-num">10</div><div class="stat-label">Practice Sets</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-it-works how-unique">
+        <div class="container">
+          <h2>How the G1 Test Works</h2>
+          <div class="how-cards">
+            <article class="how-card">
+              <div class="step-badge" aria-hidden="true">1</div>
+              <div class="card-body">
+                <h3>Two Sections</h3>
+                <p>The official G1 knowledge test typically includes questions on road signs and rules of the road. Be ready for both text and image-based questions.</p>
+              </div>
+            </article>
+            <article class="how-card">
+              <div class="step-badge" aria-hidden="true">2</div>
+              <div class="card-body">
+                <h3>Time & Score</h3>
+                <p>The mock test provides a 30-minute timer for 40 questions. You’ll see your score and detailed review at the end.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Facts: Questions • Marks • Tests -->
+      <section class="facts facts-unique" aria-labelledby="facts-title">
+        <div class="container">
+          <h2 id="facts-title">Questions • Marks • Tests</h2>
+          <div class="facts-grid">
+            <article class="fact-card fc-questions" aria-label="Mock test questions">
+              <div class="fact-icon" aria-hidden="true">?</div>
+              <div class="fact-num">40</div>
+              <div class="fact-label">Questions (Mock)</div>
+              <div class="fact-sub muted">Image + text</div>
+            </article>
+            <article class="fact-card fc-marks" aria-label="Passing marks">
+              <div class="fact-icon" aria-hidden="true">✓</div>
+              <div class="fact-num">80%</div>
+              <div class="fact-label">Pass Mark</div>
+              <div class="fact-sub muted">Official</div>
+            </article>
+            <article class="fact-card fc-tests" aria-label="Practice tests available">
+              <div class="fact-icon" aria-hidden="true">📝</div>
+              <div class="fact-num">10</div>
+              <div class="fact-label">Practice Tests</div>
+              <div class="fact-sub muted">+ Full Mock</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="instructions rules-unique">
+        <div class="container">
+          <h2 id="how">G1 Test Instructions &amp; Rules</h2>
+          <div class="rule-cards">
+            <article class="rule-card">
+              <header class="rule-head">
+                <div class="rule-icon" aria-hidden="true">📄</div>
+                <h3>Format</h3>
+              </header>
+              <ul class="rules-list">
+                <li>Practice tests: 20 questions (mixed signs + rules).</li>
+                <li>Full mock test: 40 questions with a 30-minute timer.</li>
+                <li>One question at a time; select an option to proceed (auto-advance).</li>
+                <li>Image questions include common Ontario traffic signs.</li>
+              </ul>
+            </article>
+            <article class="rule-card">
+              <header class="rule-head">
+                <div class="rule-icon" aria-hidden="true">✅</div>
+                <h3>Scoring &amp; Conduct</h3>
+              </header>
+              <ul class="rules-list">
+                <li>Immediate feedback: green for correct, red for incorrect.</li>
+                <li>You may skip; skipped count as incorrect.</li>
+                <li>Passing score guideline: 75%.</li>
+                <li>This is an unofficial practice resource and not affiliated with the government.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callouts rule-notes">
+            <div class="callout"><strong>Tip:</strong> Study both signs and rules—G1 includes both sections.</div>
+            <div class="callout"><strong>Reminder:</strong> Bring acceptable ID and fees when taking the official test.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="practice-tests">
+        <div class="container">
+          <h2>Practice Tests</h2>
+          <p>Warm up with shorter practice sets. Each practice test contains 20 questions.</p>
+          <div class="tickets-grid">
+            <a class="ticket" href="./test1.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/stop.svg" alt="Practice Test 1 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 1</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test2.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/yield.svg" alt="Practice Test 2 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 2</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test3.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/traffic_signals_ahead.svg" alt="Practice Test 3 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 3</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test4.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/roundabout.svg" alt="Practice Test 4 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 4</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test5.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/stop_ahead.svg" alt="Practice Test 5 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 5</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test6.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/pedestrian_crossing.svg" alt="Practice Test 6 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 6</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test7.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/no_entry.svg" alt="Practice Test 7 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 7</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test8.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/merge_left.svg" alt="Practice Test 8 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 8</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test9.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/slippery_when_wet.svg" alt="Practice Test 9 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 9</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./test10.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/railway_crossing.svg" alt="Practice Test 10 icon" /></div></div>
+              <div class="info">
+                <h3>Practice Test 10</h3>
+                <p class="muted">20 questions • Mixed signs + rules • ~15 min</p>
+                <div class="meta"><span class="badge">20 Q</span><span class="badge">Mixed</span><span class="badge">Images</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+            <a class="ticket" href="./fulltest.html">
+              <div class="sign"><div class="badge-wrap"><img src="./assets/images/speed_limit.svg" alt="Full Mock Test icon" /></div></div>
+              <div class="info">
+                <h3>Full Mock Test</h3>
+                <p class="muted">40 questions • 30-minute timer • Score & review</p>
+                <div class="meta"><span class="badge">40 Q</span><span class="badge">30m</span><span class="badge">Timed</span><span class="badge">Scored</span></div>
+              </div>
+              <div class="stub"><span class="cta-text">Start</span></div>
+            </a>
+          </div>
+          <div class="quick-links">
+            <a class="ql" href="./fulltest.html">Take Full Mock</a>
+            <a class="ql" href="#how">Test Rules</a>
+            <a class="ql" href="./about.html">About</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="gov-footer">
+      <div class="container">
+        <div class="footer-sections">
+          <div class="footer-brand">
+            <div class="brand-row">
+                <img src="./assets/images/logo-mark.svg" alt="Site logo" height="28" />
+              <span class="brand-title">Ontario G1 Practice</span>
+            </div>
+            <div class="brand-sub">Unofficial practice website to help prepare for the Ontario G1 knowledge exam.</div>
+            <p class="footer-note">This site is not affiliated with any government agency. For official information, consult the Ontario Ministry of Transportation.</p>
+          </div>
+          <div>
+            <h4>Practice</h4>
+            <ul>
+              <li><a href="#practice">All Practice Tests</a></li>
+              <li><a href="./fulltest.html">Full Mock Test</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#how">Test Rules</a></li>
+              <li><a href="#practice">Practice Overview</a></li>
+              <li><a href="./about.html">About</a></li>
+            </ul>
+          </div>
+      <div>
+            <h4>Brand</h4>
+            <div class="footer-logos">
+                <img src="./assets/images/logo-mark.svg" alt="Site logo" />
+              <img src="./assets/images/og-iamge-can.svg" alt="Flag" />
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="muted">© <span id="yearCopy"></span> Ontario G1 Practice (Unofficial)</span>
+          <div class="bottom-links">
+            <a href="#how">Rules</a>
+            <a href="#practice">Practice</a>
+            <a href="./about.html">About</a>
+          </div>
+          <a class="back-to-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+        </div>
+        <div class="watermark" aria-hidden="true"></div>
+      </div>
+    </footer>
+    <script src="./script.js" defer></script>
+  </body>
+  </html>

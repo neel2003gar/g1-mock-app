@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="320" viewBox="0 0 960 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @font-face { font-family: 'Inter'; src: local('Inter'); }
+    </style>
+  </defs>
+
+  <!-- Background left transparent intentionally -->
+  <g id="logo" transform="translate(60,40)">
+    <!-- Icon -->
+    <g id="icon" transform="translate(0,0)">
+      <!-- O / steering wheel -->
+      <circle cx="120" cy="120" r="100" fill="#0F172A"/>
+      <!-- inner knockout to create ring -->
+      <circle cx="120" cy="120" r="74" fill="#FFFFFF"/>
+      <!-- spokes (minimal) -->
+      <rect x="116" y="58" width="8" height="38" rx="4" fill="#0F172A"/>
+      <rect x="78" y="148" width="84" height="8" rx="4" fill="#0F172A"/>
+      <!-- central hub -->
+      <circle cx="120" cy="120" r="34" fill="#0F172A"/>
+      <!-- G1 text reversed out -->
+      <rect x="88" y="98" width="64" height="44" fill="#0F172A"/>
+      <text x="120" y="126" text-anchor="middle"
+            font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"
+            font-size="34" font-weight="800" fill="#FFFFFF" dominant-baseline="middle">G1</text>
+      <!-- accent notch -->
+      <path d="M120 18 L132 38 L108 38 Z" fill="#E11D48" opacity="0.9"/>
+    </g>
+
+    <!-- Wordmark -->
+    <g id="wordmark" transform="translate(260,98)">
+      <text x="0" y="0"
+            font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"
+            font-size="56" font-weight="800" fill="#0F172A" letter-spacing="0.2">
+        Ontario G1 Mock Test
+      </text>
+      <text x="0" y="30"
+            font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"
+            font-size="18" font-weight="500" fill="#0F172A" opacity="0.6" letter-spacing="2">
+        PRACTICE • LEARNER PERMIT PREP
+      </text>
+    </g>
+  </g>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#2563EB"/>
+  <path d="M28 84 L64 24 L100 84" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="84" r="12" fill="#10B981"/>
+</svg>

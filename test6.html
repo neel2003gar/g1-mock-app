@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Practice Test 6 • Ontario G1</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="./assets/images/logo-mark.svg" />
+  </head>
+  <body id="top" data-page="practice" data-test-id="test6" data-limit="20">
+    <header class="site-header">
+      <div class="gov-top">
+        <div class="container top-inner">
+          <div class="left">
+            <img src="./assets/images/og-iamge-can.svg" alt="Flag" height="18" />
+            <span>Ontario Driver Knowledge Practice</span>
+          </div>
+          <div class="right">
+            <a href="./index.html#practice">Practice</a>
+            <a href="./fulltest.html">Mock Test</a>
+            <a href="./about.html">About</a>
+          </div>
+        </div>
+      </div>
+      <div class="gov-header">
+        <div class="container header-inner">
+          <a class="gov-brand" href="./index.html">
+            <img src="./assets/images/logo-mark.svg" alt="Site logo" class="logo" />
+            <span class="title">Ontario G1 Practice</span>
+          </a>
+          <nav class="gov-nav">
+            <a href="./index.html">Home</a>
+            <a class="active" href="./index.html#practice">Practice Tests</a>
+            <a href="./fulltest.html">Full Mock Test</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+      <div class="gov-meta">
+        <div class="container meta-grid">
+          <div><strong>Session ID:</strong> <span id="sessionId">—</span></div>
+          <div><strong>Started:</strong> <span id="sessionStart">—</span></div>
+          <div><strong>Current time:</strong> <span id="currentTime" class="js-clock">—</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container test-container">
+      <div class="test-header">
+        <h1>Practice Test 6</h1>
+        <div class="progress"><div class="progress-bar" id="progressBar" style="width:0%"></div></div>
+        <div class="progress-text" id="progressText">Question 1 of 20</div>
+      </div>
+
+      <aside class="notice">
+        <strong>Instructions:</strong> Select your answer to proceed. You may use the Skip button to move ahead; skipped questions are marked incorrect.
+      </aside>
+      <section id="questionArea" class="question-area" aria-live="polite"></section>
+
+      <div class="test-actions">
+        <button id="skipBtn" class="btn">Skip</button>
+        <button id="nextBtn" class="btn btn-primary" disabled>Next</button>
+      </div>
+
+      <section id="resultArea" class="result-area hidden"></section>
+    </main>
+
+    <footer class="gov-footer">
+      <div class="container">
+        <div class="footer-sections">
+          <div class="footer-brand">
+            <div class="brand-row">
+                <img src="./assets/images/logo-mark.svg" alt="Site logo" height="28" />
+              <span class="brand-title">Ontario G1 Practice</span>
+            </div>
+            <div class="brand-sub">Unofficial practice website to help prepare for the Ontario G1 knowledge exam.</div>
+            <p class="footer-note">This site is not affiliated with any government agency. For official information, consult the Ontario Ministry of Transportation.</p>
+          </div>
+          <div>
+            <h4>Practice</h4>
+            <ul>
+              <li><a href="./index.html#practice">All Practice Tests</a></li>
+              <li><a href="./fulltest.html">Full Mock Test</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="./index.html#how">Test Rules</a></li>
+              <li><a href="./index.html#practice">Practice Overview</a></li>
+              <li><a href="./about.html">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Brand</h4>
+            <div class="footer-logos">
+                <img src="./assets/images/logo-mark.svg" alt="Site logo" />
+              <img src="./assets/images/og-iamge-can.svg" alt="Flag" />
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="muted">© <span id="yearCopy"></span> Ontario G1 Practice (Unofficial)</span>
+          <div class="bottom-links">
+            <a href="./index.html#how">Rules</a>
+            <a href="./index.html#practice">Practice</a>
+            <a href="./about.html">About</a>
+          </div>
+          <a class="back-to-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+        </div>
+        <div class="watermark" aria-hidden="true"></div>
+      </div>
+    </footer>
+    <script src="./questions.js" defer></script>
+    <script src="./script.js" defer></script>
+  </body>
+  </html>

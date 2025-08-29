@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+	<!-- Background -->
+	<rect width="1200" height="600" fill="#fff"/>
+	<!-- Left red band -->
+	<rect width="300" height="600" x="0" y="0" fill="#FF0000"/>
+	<!-- Right red band -->
+	<rect width="300" height="600" x="900" y="0" fill="#FF0000"/>
+	<!-- Maple Leaf -->
+	<g transform="translate(600,300) scale(3)">
+		<path fill="#FF0000" d="M0,-90 L14,-28 L47,-35 L27,-3 L60,10 L20,20 L33,50 L0,32 L-33,50 L-20,20 L-60,10 L-27,-3 L-47,-35 L-14,-28 Z"/>
+	</g>
+</svg>

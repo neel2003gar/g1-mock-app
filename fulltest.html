@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Full Mock Test • Ontario G1</title>
+    <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="./assets/images/logo-mark.svg" />
+  </head>
+  <body id="top" data-page="fulltest" data-test-id="full" data-limit="40" data-timer="1800">
+    <header class="site-header">
+      <div class="gov-top">
+        <div class="container top-inner">
+          <div class="left">
+            <img src="./assets/images/og-iamge-can.svg" alt="Flag" height="18" />
+            <span>Ontario Driver Knowledge Practice</span>
+          </div>
+          <div class="right">
+            <a href="./index.html#practice">Practice</a>
+            <a href="./fulltest.html">Mock Test</a>
+            <a href="./about.html">About</a>
+          </div>
+        </div>
+      </div>
+      <div class="gov-header">
+        <div class="container header-inner">
+          <a class="gov-brand" href="./index.html">
+            <img src="./assets/images/logo-mark.svg" alt="Site logo" class="logo" />
+            <span class="title">Ontario G1 Practice</span>
+          </a>
+          <nav class="gov-nav">
+            <a href="./index.html">Home</a>
+            <a href="./index.html#practice">Practice Tests</a>
+            <a class="active" href="./fulltest.html">Full Mock Test</a>
+            <a href="./about.html">About</a>
+          </nav>
+        </div>
+      </div>
+      <div class="gov-meta">
+        <div class="container meta-grid">
+          <div><strong>Session ID:</strong> <span id="sessionId">—</span></div>
+          <div><strong>Started:</strong> <span id="sessionStart">—</span></div>
+          <div><strong>Current time:</strong> <span id="currentTime" class="js-clock">—</span></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Pre-test Rules & Acceptance Overlay (also used for countdown) -->
+    <div id="pretestOverlay" class="pretest-backdrop" role="dialog" aria-modal="true" aria-labelledby="pretestTitle">
+      <div class="pretest-card container" id="pretestCard">
+        <h2 id="pretestTitle">Full Mock Test — Rules & Regulations</h2>
+        <p class="muted">Please read the rules below. You must accept before the test can begin.</p>
+        <div class="pretest-rules" id="pretestScroll">
+          <ol>
+            <li>This mock test contains 40 questions and is timed at 30 minutes.</li>
+            <li>One question is shown at a time. Selecting an option shows immediate feedback and advances automatically.</li>
+            <li>You may skip a question. Skipped or unanswered questions are counted as incorrect.</li>
+            <li>The test will automatically submit when the timer reaches zero.</li>
+            <li>Your results are for study purposes only and do not represent an official score.</li>
+            <li>Do not refresh the page during the test. Doing so will reset progress.</li>
+            <li>Accessibility tip: You can navigate options with Tab and select using Space/Enter.</li>
+          </ol>
+        </div>
+        <div class="pretest-actions">
+          <label class="accept">
+            <input type="checkbox" id="acceptRules" /> I have read and accept the rules
+          </label>
+          <button id="beginCountdownBtn" class="btn btn-primary" disabled>Begin (5s)</button>
+        </div>
+        <div class="pretest-hint muted">Scroll to the end to enable acceptance.</div>
+      </div>
+    </div>
+
+    <main class="container test-container">
+      <div class="test-header">
+        <h1>Full Mock Test</h1>
+        <div class="header-row">
+          <div class="progress"><div class="progress-bar" id="progressBar" style="width:0%"></div></div>
+          <div class="timer" id="timer">30:00</div>
+        </div>
+        <div class="progress-text" id="progressText">Question 1 of 40</div>
+      </div>
+
+      <aside class="notice">
+        <strong>Instructions:</strong> This is a timed test (30 minutes). Select your answer to proceed or use Skip to move on. Skipped and unanswered questions count as incorrect. The test auto-submits when time expires.
+      </aside>
+      <section id="questionArea" class="question-area" aria-live="polite"></section>
+
+      <div class="test-actions">
+        <button id="skipBtn" class="btn">Skip</button>
+        <button id="nextBtn" class="btn btn-primary" disabled>Next</button>
+      </div>
+
+      <section id="resultArea" class="result-area hidden"></section>
+    </main>
+
+    <footer class="gov-footer">
+      <div class="container">
+        <div class="footer-sections">
+          <div class="footer-brand">
+            <div class="brand-row">
+              <img src="./assets/images/logo-mark.svg" alt="Site logo" height="28" />
+              <span class="brand-title">Ontario G1 Practice</span>
+            </div>
+            <div class="brand-sub">Unofficial practice website to help prepare for the Ontario G1 knowledge exam.</div>
+            <p class="footer-note">This site is not affiliated with any government agency. For official information, consult the Ontario Ministry of Transportation.</p>
+          </div>
+          <div>
+            <h4>Practice</h4>
+            <ul>
+              <li><a href="./index.html#practice">All Practice Tests</a></li>
+              <li><a href="./fulltest.html">Full Mock Test</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="./index.html#how">Test Rules</a></li>
+              <li><a href="./index.html#practice">Practice Overview</a></li>
+              <li><a href="./about.html">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Brand</h4>
+            <div class="footer-logos">
+              <img src="./assets/images/logo-mark.svg" alt="Site logo" />
+              <img src="./assets/images/og-iamge-can.svg" alt="Flag" />
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="muted">© <span id="yearCopy"></span> Ontario G1 Practice (Unofficial)</span>
+          <div class="bottom-links">
+            <a href="./index.html#how">Rules</a>
+            <a href="./index.html#practice">Practice</a>
+            <a href="./about.html">About</a>
+          </div>
+          <a class="back-to-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+        </div>
+        <div class="watermark" aria-hidden="true"></div>
+      </div>
+    </footer>
+    <script src="./questions.js" defer></script>
+    <script src="./script.js" defer></script>
+  </body>
+  </html>
